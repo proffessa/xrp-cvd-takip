@@ -1,0 +1,6 @@
+flask
+dash
+pandas
+plotly
+websocket-client
+gunicorn
